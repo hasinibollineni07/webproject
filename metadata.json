@@ -1,0 +1,8 @@
+{
+  "name": "Remix MarkScan",
+  "description": "Table-aware handwritten exam booklet OCR scanner with internal choice calculation and Excel mark sheet mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
